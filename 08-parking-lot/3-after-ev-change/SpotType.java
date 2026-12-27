@@ -1,0 +1,1 @@
+enum SpotType { SMALL, MEDIUM, LARGE, CHARGING }
